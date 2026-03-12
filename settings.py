@@ -1,0 +1,20 @@
+WIDTH = 540
+HEIGHT = 600
+FPS = 60
+TITLE = "Sudoku"
+FONT_NAME = "comicsans" # 預設字體
+
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+LIGHTGREY = (200, 200, 200)
+DARKGREY = (100, 100, 100) 
+
+BG_COLOR = (245, 247, 250)       # 淺灰白
+GRID_COLOR = (220, 225, 230)
+BLUE = (180, 215, 255)
+BG_HIGHLIGHT = (220, 235, 255)   # 淺藍色
+NUM_HIGHLIGHT = (255, 255, 150)  # 亮黃色
+
+TITLE_COLOR = (44, 62, 80)       # 深藍灰
+BTN_PRIMARY = (52, 152, 219)
+BTN_HOVER = (41, 128, 185) 
